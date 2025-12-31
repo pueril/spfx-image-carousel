@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-image-carousel-client-side-solution",
+    "id": "1b18d1cc-6057-48a3-9263-0194af5fa788",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-image-carousel description"
+      },
+      "longDescription": {
+        "default": "spfx-image-carousel description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-image-carousel Feature",
+        "description": "The feature that activates elements of the spfx-image-carousel solution.",
+        "id": "47af76f5-b351-4c60-a552-24c1532a6d1b",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-image-carousel.sppkg"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.19.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-image-carousel",
+    "libraryId": "1b18d1cc-6057-48a3-9263-0194af5fa788",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-image-carousel",
+    "solutionShortDescription": "spfx-image-carousel description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
